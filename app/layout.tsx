@@ -9,7 +9,7 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "Serge Formation - Développez vos compétences",
+  title: "LLAS Formation - Développez vos compétences",
   description: "Formations professionnelles en marketing digital, vente, leadership et communication. Accompagnement personnalisé pour transformer votre avenir.",
 };
 
