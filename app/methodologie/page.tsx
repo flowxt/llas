@@ -7,32 +7,27 @@ export default function Methodologie() {
     {
       number: "01",
       title: "Analyse de vos besoins",
-      description: "On échange pour identifier vos objectifs, votre niveau actuel et vos attentes.",
-      color: "from-primary to-primary-light"
+      description: "On échange pour identifier vos objectifs, votre niveau actuel et vos attentes."
     },
     {
       number: "02",
       title: "Un programme sur-mesure",
-      description: "Chaque formation est adaptée à votre rythme et à votre profil.",
-      color: "from-accent-orange to-accent-orange-dark"
+      description: "Chaque formation est adaptée à votre rythme et à votre profil."
     },
     {
       number: "03",
       title: "Apprentissage actif",
-      description: "Alternance de théorie simple + d'exercices concrets.",
-      color: "from-primary to-primary-light"
+      description: "Alternance de théorie simple + d'exercices concrets."
     },
     {
       number: "04",
       title: "Accompagnement continu",
-      description: "Je reste disponible pendant et après la formation pour vous guider.",
-      color: "from-accent-orange to-accent-orange-dark"
+      description: "Je reste disponible pendant et après la formation pour vous guider."
     },
     {
       number: "05",
       title: "Évaluation & Attestation",
-      description: "Vous repartez avec une attestation et surtout des compétences réelles.",
-      color: "from-primary to-primary-light"
+      description: "Vous repartez avec une attestation et surtout des compétences réelles."
     }
   ];
 
@@ -65,7 +60,7 @@ export default function Methodologie() {
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
             <div className="relative">
               {/* Ligne verticale */}
-              <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-primary via-accent-orange to-primary hidden md:block"></div>
+              <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-primary via-primary-light to-primary hidden md:block"></div>
               
               <div className="space-y-8">
                 {steps.map((step, index) => (
@@ -74,7 +69,7 @@ export default function Methodologie() {
                     className="card-hover relative flex items-start gap-6 md:gap-8"
                   >
                     {/* Numéro */}
-                    <div className={`relative z-10 flex-shrink-0 w-16 h-16 bg-gradient-to-br ${step.color} rounded-2xl flex items-center justify-center text-[#1b1e3f] font-extrabold text-xl shadow-lg`}>
+                    <div className="relative z-10 flex-shrink-0 w-16 h-16 bg-gradient-to-br from-primary-light to-primary rounded-2xl flex items-center justify-center text-[#1b1e3f] font-extrabold text-xl shadow-lg">
                       {step.number}
                     </div>
                     
@@ -102,12 +97,14 @@ export default function Methodologie() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {[
-                { icon: "🎯", title: "Orienté résultat", desc: "Chaque module est conçu pour vous apporter des compétences directement utilisables" },
-                { icon: "💡", title: "Approche pragmatique", desc: "Moins de théorie, plus de pratique. Apprenez en faisant" },
-                { icon: "🤝", title: "Suivi personnalisé", desc: "Parce que chaque apprenant est différent, j'adapte ma pédagogie à vos besoins" }
+                { title: "Orienté résultat", desc: "Chaque module est conçu pour vous apporter des compétences directement utilisables" },
+                { title: "Approche pragmatique", desc: "Moins de théorie, plus de pratique. Apprenez en faisant" },
+                { title: "Suivi personnalisé", desc: "Parce que chaque apprenant est différent, j'adapte ma pédagogie à vos besoins" }
               ].map((item, index) => (
                 <div key={index} className="card-hover text-center p-8 bg-[#1b1e3f]/50 backdrop-blur-sm rounded-2xl border border-primary/10 hover:border-primary/40">
-                  <div className="text-5xl mb-6">{item.icon}</div>
+                  <div className="w-14 h-14 mx-auto mb-6 bg-gradient-to-br from-primary-light to-primary rounded-full flex items-center justify-center">
+                    <span className="text-[#1b1e3f] font-bold text-xl">{index + 1}</span>
+                  </div>
                   <h3 className="text-xl font-bold text-primary-light mb-4">{item.title}</h3>
                   <p className="text-white/60 leading-relaxed">{item.desc}</p>
                 </div>
@@ -119,7 +116,7 @@ export default function Methodologie() {
         {/* CTA */}
         <section className="py-24 bg-gradient-to-b from-[#252952] to-[#1b1e3f] relative overflow-hidden">
           <div className="absolute inset-0">
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-gradient-to-r from-primary/20 via-primary-light/10 to-accent-orange/10 rounded-full blur-[100px]"></div>
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-gradient-to-r from-primary/20 via-primary-light/10 to-primary/20 rounded-full blur-[100px]"></div>
           </div>
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center relative">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-6">

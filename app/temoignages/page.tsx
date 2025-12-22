@@ -7,7 +7,7 @@ export default function Temoignages() {
     {
       nom: "Sophie",
       role: "Entrepreneure",
-      texte: "Serge m'a redonné confiance dans mes capacités. Sa méthode est simple et efficace. Je recommande à 100% !",
+      texte: "LLAS m'a redonné confiance dans mes capacités. Sa méthode est simple et efficace. Je recommande à 100% !",
       note: 5
     },
     {
@@ -31,7 +31,7 @@ export default function Temoignages() {
     {
       nom: "Julien",
       role: "Commercial",
-      texte: "Serge sait transmettre avec simplicité. J'ai gagné en confiance et en compétences.",
+      texte: "LLAS sait transmettre avec simplicité. J'ai gagné en confiance et en compétences.",
       note: 5
     },
     {
@@ -131,7 +131,7 @@ export default function Temoignages() {
                 La meilleure publicité, c&apos;est la satisfaction de nos apprenants
               </p>
               <p className="text-lg text-primary-light relative z-10">
-                — Serge Formation
+                — LLAS Formation
               </p>
             </div>
           </div>
@@ -145,13 +145,15 @@ export default function Temoignages() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {[
-                { icon: "✅", title: "Résultats concrets", desc: "Nos apprenants appliquent immédiatement ce qu'ils apprennent et voient des résultats tangibles" },
-                { icon: "🎯", title: "Approche personnalisée", desc: "Chaque formation est adaptée aux besoins spécifiques de chaque apprenant" },
-                { icon: "💪", title: "Expérience terrain", desc: "Des formations basées sur une vraie expérience professionnelle, pas seulement de la théorie" },
-                { icon: "🤝", title: "Suivi post-formation", desc: "L'accompagnement ne s'arrête pas à la fin de la formation, je reste disponible pour vous guider" }
+                { title: "Résultats concrets", desc: "Nos apprenants appliquent immédiatement ce qu'ils apprennent et voient des résultats tangibles" },
+                { title: "Approche personnalisée", desc: "Chaque formation est adaptée aux besoins spécifiques de chaque apprenant" },
+                { title: "Expérience terrain", desc: "Des formations basées sur une vraie expérience professionnelle, pas seulement de la théorie" },
+                { title: "Suivi post-formation", desc: "L'accompagnement ne s'arrête pas à la fin de la formation, je reste disponible pour vous guider" }
               ].map((item, index) => (
                 <div key={index} className="card-hover flex items-start gap-4 bg-[#252952]/50 backdrop-blur-sm p-6 rounded-xl border border-primary/10 hover:border-primary/30">
-                  <div className="text-4xl">{item.icon}</div>
+                  <div className="w-10 h-10 flex-shrink-0 bg-gradient-to-br from-primary-light to-primary rounded-full flex items-center justify-center text-[#1b1e3f] font-bold">
+                    {index + 1}
+                  </div>
                   <div>
                     <h3 className="text-xl font-bold text-primary-light mb-2">{item.title}</h3>
                     <p className="text-white/60 leading-relaxed">{item.desc}</p>
@@ -165,7 +167,7 @@ export default function Temoignages() {
         {/* CTA */}
         <section className="py-24 bg-gradient-to-b from-[#1b1e3f] to-[#252952] relative overflow-hidden">
           <div className="absolute inset-0">
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-gradient-to-r from-primary/20 via-primary-light/10 to-accent-orange/10 rounded-full blur-[100px]"></div>
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-gradient-to-r from-primary/20 via-primary-light/10 to-primary/20 rounded-full blur-[100px]"></div>
           </div>
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center relative">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-6">

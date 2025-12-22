@@ -12,7 +12,7 @@ export default function QuiSuisJe() {
         <section className="relative bg-[#1b1e3f] text-white py-20 overflow-hidden hero-pattern">
           <div className="absolute inset-0">
             <div className="absolute top-20 right-20 w-96 h-96 bg-primary/20 rounded-full blur-[120px]"></div>
-            <div className="absolute bottom-10 left-20 w-80 h-80 bg-accent-orange/10 rounded-full blur-[100px]"></div>
+            <div className="absolute bottom-10 left-20 w-80 h-80 bg-primary-light/10 rounded-full blur-[100px]"></div>
           </div>
           <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="text-center">
@@ -22,7 +22,7 @@ export default function QuiSuisJe() {
               </div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
                 <span className="text-white">À propos de </span>
-                <span className="text-primary-light">Serge Formation</span>
+                <span className="text-primary-light">LLAS Formation</span>
               </h1>
             </div>
           </div>
@@ -36,22 +36,21 @@ export default function QuiSuisJe() {
                 <div className="relative">
                   <div className="absolute -inset-4 bg-gradient-to-br from-primary/30 via-primary-light/20 to-transparent rounded-full blur-3xl"></div>
                   <Image
-                    src="/serge-removebg-preview.png"
-                    alt="Serge - Formateur professionnel"
+                    src="/serge-pro.png"
+                    alt="Formateur professionnel"
                     width={400}
                     height={400}
                     className="relative drop-shadow-2xl"
                   />
                   {/* Badge */}
-                  <div className="absolute -bottom-4 -right-4 bg-gradient-to-r from-accent-orange to-accent-orange-dark text-white px-4 py-2 rounded-full font-bold text-sm shadow-lg">
+                  <div className="absolute -bottom-4 -right-4 bg-gradient-to-r from-primary-light to-primary text-[#1b1e3f] px-4 py-2 rounded-full font-bold text-sm shadow-lg">
                     15+ ans d&apos;expérience
                   </div>
                 </div>
               </div>
               <div className="order-1 lg:order-2">
                 <p className="text-xl text-white mb-6 leading-relaxed">
-                  Je suis <span className="font-bold text-primary-light">Serge</span>, formateur 
-                  professionnel passionné par la transmission et le développement des compétences.
+                  Formateur professionnel passionné par la transmission et le développement des compétences.
                 </p>
                 <p className="text-lg text-white/70 leading-relaxed mb-6">
                   Avec plusieurs années d&apos;expérience dans le digital, la vente, la communication 
@@ -67,22 +66,23 @@ export default function QuiSuisJe() {
 
             {/* Mission */}
             <div className="mb-20 p-10 bg-[#252952]/80 backdrop-blur-sm rounded-2xl border border-primary/20">
-              <h2 className="text-3xl font-extrabold text-white mb-8 flex items-center gap-3">
-                <span className="text-4xl">🎯</span>
-                <span>Ma mission</span>
+              <h2 className="text-3xl font-extrabold text-white mb-8">
+                Ma mission
               </h2>
               <p className="text-xl text-white/90 mb-8">
                 Vous aider à progresser rapidement grâce à :
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {[
-                  { icon: "✨", title: "Des explications simples", desc: "Pas de jargon inutile, des concepts clairs et accessibles à tous" },
-                  { icon: "💪", title: "Des exercices concrets", desc: "Des mises en pratique immédiatement applicables dans votre quotidien" },
-                  { icon: "📊", title: "Des retours personnalisés", desc: "Un suivi adapté à votre progression et vos besoins spécifiques" },
-                  { icon: "❤️", title: "Un accompagnement humain", desc: "Bienveillance, écoute et soutien tout au long de votre parcours" }
+                  { title: "Des explications simples", desc: "Pas de jargon inutile, des concepts clairs et accessibles à tous" },
+                  { title: "Des exercices concrets", desc: "Des mises en pratique immédiatement applicables dans votre quotidien" },
+                  { title: "Des retours personnalisés", desc: "Un suivi adapté à votre progression et vos besoins spécifiques" },
+                  { title: "Un accompagnement humain", desc: "Bienveillance, écoute et soutien tout au long de votre parcours" }
                 ].map((item, index) => (
                   <div key={index} className="card-hover flex items-start gap-4 p-6 bg-[#1b1e3f]/50 rounded-xl border border-primary/10 hover:border-primary/30">
-                    <div className="text-3xl">{item.icon}</div>
+                    <div className="w-10 h-10 flex-shrink-0 bg-gradient-to-br from-primary-light to-primary rounded-full flex items-center justify-center text-[#1b1e3f] font-bold">
+                      {index + 1}
+                    </div>
                     <div>
                       <h3 className="font-bold text-lg text-primary-light mb-2">
                         {item.title}
@@ -98,9 +98,8 @@ export default function QuiSuisJe() {
 
             {/* Vision */}
             <div className="p-10 bg-gradient-to-br from-primary/20 to-primary/5 backdrop-blur-sm rounded-2xl border-l-4 border-primary-light">
-              <h2 className="text-3xl font-extrabold text-white mb-6 flex items-center gap-3">
-                <span className="text-4xl">🌱</span>
-                <span>Ma vision</span>
+              <h2 className="text-3xl font-extrabold text-white mb-6">
+                Ma vision
               </h2>
               <p className="text-xl text-white mb-4">
                 La formation n&apos;est pas qu&apos;un transfert de compétences : c&apos;est une 

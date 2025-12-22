@@ -5,7 +5,6 @@ import Footer from "../components/Footer";
 export default function Formations() {
   const formations = [
     {
-      icon: "💻",
       title: "Formation Marketing Digital",
       subtitle: "Devenez autonome",
       description: "Apprenez à :",
@@ -15,11 +14,9 @@ export default function Formations() {
         "Comprendre le SEO et les bases de Google",
         "Créer du contenu impactant"
       ],
-      badges: ["Accessible débutants", "Présentiel / Distanciel"],
-      color: "from-primary to-primary-light"
+      badges: ["Accessible débutants", "Présentiel / Distanciel"]
     },
     {
-      icon: "🤝",
       title: "Formation Vente & Prospection",
       subtitle: "Devenez performant",
       description: "Vous apprendrez à :",
@@ -29,11 +26,9 @@ export default function Formations() {
         "Gérer les objections",
         "Transformer plus de prospects en clients"
       ],
-      badges: ["Idéal pour commerciaux, entrepreneurs, freelances"],
-      color: "from-accent-orange to-accent-orange-dark"
+      badges: ["Idéal pour commerciaux, entrepreneurs, freelances"]
     },
     {
-      icon: "🎤",
       title: "Formation Communication & Prise de parole",
       subtitle: "Gagnez en assurance",
       description: "Objectifs :",
@@ -43,11 +38,9 @@ export default function Formations() {
         "Parler devant un groupe",
         "Développer sa présence"
       ],
-      badges: ["Présentiel recommandé", "Tous niveaux"],
-      color: "from-primary to-primary-light"
+      badges: ["Présentiel recommandé", "Tous niveaux"]
     },
     {
-      icon: "👥",
       title: "Formation Leadership & Management",
       subtitle: "Dirigez avec efficacité",
       description: "Pour ceux qui veulent :",
@@ -57,11 +50,9 @@ export default function Formations() {
         "Déléguer efficacement",
         "Gérer les situations difficiles"
       ],
-      badges: ["Managers et dirigeants", "Cas pratiques"],
-      color: "from-accent-orange to-accent-orange-dark"
+      badges: ["Managers et dirigeants", "Cas pratiques"]
     },
     {
-      icon: "🚀",
       title: "Formation Entrepreneur / Indépendant",
       subtitle: "Lancez votre activité",
       description: "Apprenez à :",
@@ -71,8 +62,7 @@ export default function Formations() {
         "Structurer votre activité",
         "Mettre en place un plan d'action clair"
       ],
-      badges: ["Idéal en début d'activité", "Accompagnement personnalisé"],
-      color: "from-primary to-primary-light"
+      badges: ["Idéal en début d'activité", "Accompagnement personnalisé"]
     }
   ];
 
@@ -84,7 +74,7 @@ export default function Formations() {
         <section className="relative bg-[#1b1e3f] text-white py-20 overflow-hidden hero-pattern">
           <div className="absolute inset-0">
             <div className="absolute top-20 left-20 w-96 h-96 bg-primary/20 rounded-full blur-[120px]"></div>
-            <div className="absolute bottom-10 right-20 w-80 h-80 bg-accent-orange/10 rounded-full blur-[100px]"></div>
+            <div className="absolute bottom-10 right-20 w-80 h-80 bg-primary-light/10 rounded-full blur-[100px]"></div>
           </div>
           <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
             <div className="inline-flex items-center gap-2 bg-primary/10 border border-primary/30 rounded-full px-4 py-2 mb-6">
@@ -93,7 +83,7 @@ export default function Formations() {
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
               <span className="text-white">Nos </span>
-              <span className="animated-gradient-text">formations</span>
+              <span className="text-primary-light">formations</span>
             </h1>
             <p className="text-xl text-white/70 max-w-2xl mx-auto">
               Des formations concrètes et pratiques pour booster vos compétences et transformer votre carrière
@@ -111,10 +101,12 @@ export default function Formations() {
                   className="card-hover bg-[#252952]/80 backdrop-blur-sm rounded-2xl border border-primary/10 hover:border-primary/40 p-8 overflow-hidden relative group"
                 >
                   {/* Barre de couleur */}
-                  <div className={`absolute top-0 left-0 w-full h-1 bg-gradient-to-r ${formation.color}`}></div>
+                  <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary to-primary-light"></div>
                   
                   <div className="flex flex-col lg:flex-row items-start gap-6">
-                    <div className="text-6xl group-hover:scale-110 transition-transform duration-300">{formation.icon}</div>
+                    <div className="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-primary-light to-primary rounded-2xl flex items-center justify-center text-[#1b1e3f] font-extrabold text-xl shadow-lg">
+                      {String(index + 1).padStart(2, '0')}
+                    </div>
                     <div className="flex-1">
                       <h2 className="text-2xl lg:text-3xl font-extrabold text-white mb-2 group-hover:text-primary-light transition-colors">
                         {formation.title}
@@ -165,7 +157,7 @@ export default function Formations() {
         {/* CTA Section */}
         <section className="py-24 bg-[#1b1e3f] relative overflow-hidden">
           <div className="absolute inset-0">
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-gradient-to-r from-primary/20 via-primary-light/10 to-accent-orange/10 rounded-full blur-[100px]"></div>
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-gradient-to-r from-primary/20 via-primary-light/10 to-primary/20 rounded-full blur-[100px]"></div>
           </div>
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center relative">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-6">

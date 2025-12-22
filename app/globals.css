@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  /* Palette basée sur le logo Serge Formation */
+  /* Palette basée sur le logo LLAS Formation */
   --background: #1b1e3f;
   --background-dark: #12142d;
   --background-light: #252952;
@@ -12,7 +12,7 @@
   --primary-light: #00d400;
   --primary-dark: #008800;
   
-  /* Orange du logo - accent secondaire */
+  /* Orange uniquement pour les étoiles des témoignages */
   --accent-orange: #f88c08;
   --accent-orange-dark: #eb7023;
   
@@ -99,7 +99,7 @@ body {
   animation: pulse-green 2s infinite;
 }
 
-/* Gradient text animation */
+/* Gradient text animation - Uniquement vert */
 @keyframes gradient-shift {
   0% {
     background-position: 0% 50%;
@@ -113,7 +113,7 @@ body {
 }
 
 .animated-gradient-text {
-  background: linear-gradient(90deg, #00d400, #00aa00, #f88c08, #00d400);
+  background: linear-gradient(90deg, #00d400, #00ff00, #00aa00, #00d400);
   background-size: 300% 100%;
   animation: gradient-shift 4s ease infinite;
   -webkit-background-clip: text;
@@ -126,10 +126,10 @@ body {
   background-image: 
     radial-gradient(circle at 20% 80%, rgba(0, 212, 0, 0.08) 0%, transparent 50%),
     radial-gradient(circle at 80% 20%, rgba(0, 170, 0, 0.08) 0%, transparent 50%),
-    radial-gradient(circle at 50% 50%, rgba(248, 140, 8, 0.03) 0%, transparent 50%);
+    radial-gradient(circle at 50% 50%, rgba(0, 212, 0, 0.03) 0%, transparent 50%);
 }
 
-/* Bouton style Serge Formation */
+/* Bouton style LLAS Formation */
 .btn-serge {
   background: linear-gradient(135deg, #00d400 0%, #00aa00 100%);
   color: #1b1e3f;
@@ -161,9 +161,9 @@ body {
   box-shadow: 0 20px 40px rgba(0, 212, 0, 0.4);
 }
 
-/* Card hover effect */
+/* Card hover effect amélioré */
 .card-hover {
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .card-hover:hover {
@@ -176,7 +176,7 @@ body {
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
 }
 
-/* Floating animation */
+/* Floating animation - Plus fluide */
 @keyframes float {
   0%, 100% {
     transform: translateY(0px);
@@ -188,4 +188,106 @@ body {
 
 .float-animation {
   animation: float 6s ease-in-out infinite;
+}
+
+/* Glow effect pour les éléments importants */
+.glow-green {
+  box-shadow: 0 0 20px rgba(0, 212, 0, 0.3), 0 0 40px rgba(0, 170, 0, 0.2);
+}
+
+/* Animation d'apparition au scroll */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* Effet de bordure animée */
+@keyframes borderGlow {
+  0%, 100% {
+    border-color: rgba(0, 170, 0, 0.3);
+  }
+  50% {
+    border-color: rgba(0, 212, 0, 0.6);
+  }
+}
+
+.border-glow {
+  animation: borderGlow 3s ease-in-out infinite;
+}
+
+/* Effet de shine sur les cartes */
+.card-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-shine::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    to bottom right,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0) 40%,
+    rgba(255, 255, 255, 0.05) 50%,
+    rgba(255, 255, 255, 0) 60%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: rotate(45deg);
+  transition: all 0.5s ease;
+}
+
+.card-shine:hover::after {
+  left: 100%;
+  top: 100%;
+}
+
+/* Responsive text gradient */
+@media (max-width: 640px) {
+  .animated-gradient-text {
+    background-size: 400% 100%;
+  }
+}
+
+/* Amélioration des liens de navigation */
+.nav-link {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--primary-light), var(--primary));
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Effet de zoom sur les images */
+.zoom-on-hover {
+  transition: transform 0.5s ease;
+}
+
+.zoom-on-hover:hover {
+  transform: scale(1.05);
 }
